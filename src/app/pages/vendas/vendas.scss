@@ -1,0 +1,27 @@
+.container {
+  padding: 20px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  background: #eeeeee;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #2e7d32;
+}
+
+button {
+  margin-top: 15px;
+  background: #2e7d32;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}

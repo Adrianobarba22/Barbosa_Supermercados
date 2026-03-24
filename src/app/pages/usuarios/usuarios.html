@@ -1,0 +1,19 @@
+<div class="container">
+
+  <h2>Cadastro de Usuários</h2>
+
+  <div class="form">
+    <input [(ngModel)]="usuario.nome" placeholder="Nome">
+    <input [(ngModel)]="usuario.email" placeholder="Email">
+
+    <button (click)="salvar()">Salvar</button>
+  </div>
+
+  <ul class="lista">
+    <li *ngFor="let u of usuarios; let i = index">
+      <span>{{ u.nome }} - {{ u.email }}</span>
+      <button (click)="deletar(i)">Excluir</button>
+    </li>
+  </ul>
+
+</div>

@@ -1,0 +1,14 @@
+<div class="container">
+
+  <h2>Carrinho</h2>
+
+  <div class="item" *ngFor="let item of carrinho">
+    <span>{{ item.nome }}</span>
+    <span>R$ {{ item.preco }}</span>
+  </div>
+
+  <h3>Total: R$ {{ total }}</h3>
+
+  <button (click)="finalizar()">Finalizar Compra</button>
+
+</div>
